@@ -44,5 +44,4 @@ A production-ready, locally hosted Retrieval-Augmented Generation (RAG) chatbot 
 	uvicorn main:app --reload
 	python test_bot.py
 	
-	```bash
 	
