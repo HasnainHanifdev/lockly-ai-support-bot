@@ -1,0 +1,4 @@
+venv/
+lockly_vector_db/
+__pycache__/
+*.txt
